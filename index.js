@@ -13,8 +13,8 @@ const upload = multer({ storage: multer.memoryStorage() });
 app.use(cors());
 app.use(express.json());
 
-const TELEGRAM_BOT_TOKEN = '8378865849:AAHLJXZkWYSiROhpf_pw7aZngh6MAtzT-rA';
-const TELEGRAM_CHAT_ID = '1090336916';
+const TELEGRAM_BOT_TOKEN = '8144558852:AAEHQhhq4O-rr-2C9O7nJKt0WnCkcJpRu2o';
+const TELEGRAM_CHAT_ID = '-1003066155907';
 
 const parser = new Parser({
     headers: { 'User-Agent': 'WP-Fond-RSS/1.0 (+https://wp-fond.pl)' }
